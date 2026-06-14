@@ -1,0 +1,24 @@
+{
+  "api_number": "42-003-66099",
+  "basin": "permian_delaware",
+  "completion_date": "2019-08-01",
+  "first_production_date": "2019-08-01",
+  "lateral_length_ft": 10000,
+  "vintage_year": 2019,
+  "records": [
+    {"production_date": "2019-08", "oil_bbl": 13000, "gas_mcf": 19500, "water_bbl": 7500, "days_on": 31, "reporting_source": "operator"},
+    {"production_date": "2019-09", "oil_bbl": 11200, "gas_mcf": 16800, "water_bbl": 7200, "days_on": 30, "reporting_source": "operator"},
+    {"production_date": "2019-10", "oil_bbl": 9800, "gas_mcf": 14700, "water_bbl": 6900, "days_on": 31, "reporting_source": "operator"},
+    {"production_date": "2019-11", "oil_bbl": 8600, "gas_mcf": 12900, "water_bbl": 6600, "days_on": 30, "reporting_source": "operator"},
+    {"production_date": "2019-12", "oil_bbl": 7600, "gas_mcf": 11400, "water_bbl": 6300, "days_on": 31, "reporting_source": "operator"},
+    {"production_date": "2020-01", "oil_bbl": 3100, "gas_mcf": 4650, "water_bbl": 6000, "days_on": 31, "reporting_source": "state"},
+    {"production_date": "2020-02", "oil_bbl": 3800, "gas_mcf": 5700, "water_bbl": 5800, "days_on": 29, "reporting_source": "state"},
+    {"production_date": "2020-03", "oil_bbl": 3400, "gas_mcf": 5100, "water_bbl": 5500, "days_on": 31, "reporting_source": "state"},
+    {"production_date": "2020-04", "oil_bbl": 3100, "gas_mcf": 4650, "water_bbl": 5200, "days_on": 30, "reporting_source": "state"},
+    {"production_date": "2020-05", "oil_bbl": 2800, "gas_mcf": 4200, "water_bbl": 4900, "days_on": 31, "reporting_source": "state"},
+    {"production_date": "2020-06", "oil_bbl": 2500, "gas_mcf": 3750, "water_bbl": 4700, "days_on": 30, "reporting_source": "state"},
+    {"production_date": "2020-07", "oil_bbl": 2300, "gas_mcf": 3450, "water_bbl": 4500, "days_on": 31, "reporting_source": "state"},
+    {"production_date": "2020-08", "oil_bbl": 2100, "gas_mcf": 3150, "water_bbl": 4300, "days_on": 31, "reporting_source": "state"},
+    {"production_date": "2020-09", "oil_bbl": 1900, "gas_mcf": 2850, "water_bbl": 4100, "days_on": 30, "reporting_source": "state"}
+  ]
+}

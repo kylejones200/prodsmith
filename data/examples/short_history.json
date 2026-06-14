@@ -1,0 +1,15 @@
+{
+  "api_number": "42-003-55088",
+  "basin": "permian_delaware",
+  "completion_date": "2020-01-15",
+  "first_production_date": "2020-03-01",
+  "lateral_length_ft": 8800,
+  "vintage_year": 2020,
+  "records": [
+    {"production_date": "2020-03", "oil_bbl": 9200, "gas_mcf": 13800, "water_bbl": 5100, "days_on": 31},
+    {"production_date": "2020-04", "oil_bbl": 8100, "gas_mcf": 12150, "water_bbl": 4800, "days_on": 30},
+    {"production_date": "2020-05", "oil_bbl": 7200, "gas_mcf": 10800, "water_bbl": 4500, "days_on": 31},
+    {"production_date": "2020-06", "oil_bbl": 6400, "gas_mcf": 9600, "water_bbl": 4200, "days_on": 30},
+    {"production_date": "2020-07", "oil_bbl": 5800, "gas_mcf": 8700, "water_bbl": 4000, "days_on": 31}
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "api_number": "42-003-45678",
+  "basin": "permian_delaware",
+  "completion_date": "2019-06-15",
+  "first_production_date": "2019-08-01",
+  "lateral_length_ft": 10200,
+  "vintage_year": 2019,
+  "records": [
+    {"production_date": "2019-08", "oil_bbl": 14200, "gas_mcf": 21300, "water_bbl": 8200, "days_on": 31},
+    {"production_date": "2019-09", "oil_bbl": 11800, "gas_mcf": 17700, "water_bbl": 9100, "days_on": 30},
+    {"production_date": "2019-10", "oil_bbl": 9800, "gas_mcf": 14700, "water_bbl": 8800, "days_on": 31},
+    {"production_date": "2019-11", "oil_bbl": 8200, "gas_mcf": 12300, "water_bbl": 7600, "days_on": 30},
+    {"production_date": "2019-12", "oil_bbl": 7100, "gas_mcf": 10650, "water_bbl": 6900, "days_on": 31},
+    {"production_date": "2020-01", "oil_bbl": 6200, "gas_mcf": 9300, "water_bbl": 6400, "days_on": 31},
+    {"production_date": "2020-02", "oil_bbl": 5400, "gas_mcf": 8100, "water_bbl": 5800, "days_on": 29},
+    {"production_date": "2020-03", "oil_bbl": 4800, "gas_mcf": 7200, "water_bbl": 5200, "days_on": 31},
+    {"production_date": "2020-04", "oil_bbl": 4200, "gas_mcf": 6300, "water_bbl": 4700, "days_on": 30},
+    {"production_date": "2020-05", "oil_bbl": 3800, "gas_mcf": 5700, "water_bbl": 4300, "days_on": 31},
+    {"production_date": "2020-06", "oil_bbl": 3400, "gas_mcf": 5100, "water_bbl": 3900, "days_on": 30},
+    {"production_date": "2020-07", "oil_bbl": 3100, "gas_mcf": 4650, "water_bbl": 3600, "days_on": 31},
+    {"production_date": "2020-08", "oil_bbl": 2800, "gas_mcf": 4200, "water_bbl": 3300, "days_on": 31},
+    {"production_date": "2020-09", "oil_bbl": 2500, "gas_mcf": 3750, "water_bbl": 3000, "days_on": 30},
+    {"production_date": "2020-10", "oil_bbl": 2300, "gas_mcf": 3450, "water_bbl": 2800, "days_on": 31}
+  ]
+}

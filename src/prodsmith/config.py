@@ -1,0 +1,17 @@
+"""Paths and constants for prodsmith."""
+
+from pathlib import Path
+
+PROJECT_DIR = Path(__file__).resolve().parents[2]
+DATA_DIR = PROJECT_DIR / "data"
+EXAMPLES_DIR = DATA_DIR / "examples"
+DEFAULT_PRIORS_PATH = DATA_DIR / "priors.json"
+
+DATE_FORMAT = "%Y-%m"
+MIN_MONTHS_TYPE_CURVE = 12
+MIN_MONTHS_DECLINE = 6
+MIN_STABLE_MONTHS_POST_CLEANUP = 5
+ANALOG_OUTLIER_MULTIPLIER = 8.0
+RATE_SPIKE_MULTIPLIER = 3.0
+PHASE_SWAP_MIN_MONTHS = 3
+REPORTING_CHANGE_THRESHOLD = 0.5

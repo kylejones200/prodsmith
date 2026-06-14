@@ -1,0 +1,27 @@
+{
+  "peak_oil_bbl_per_month": {
+    "permian_delaware": 18000,
+    "permian_midland": 16000,
+    "kansas_conventional": 800
+  },
+  "peak_gas_mcf_per_month": {
+    "permian_delaware": 28000,
+    "permian_midland": 24000,
+    "kansas_conventional": 1200
+  },
+  "gas_oil_ratio": {
+    "permian_delaware": 1.5,
+    "permian_midland": 1.4,
+    "kansas_conventional": 2.0
+  },
+  "max_oil_bbl_per_day": {
+    "permian_delaware": 1200,
+    "permian_midland": 1000,
+    "kansas_conventional": 80
+  },
+  "max_gas_mcf_per_day": {
+    "permian_delaware": 3000,
+    "permian_midland": 2500,
+    "kansas_conventional": 150
+  }
+}
